@@ -1,0 +1,21 @@
+{
+  "repo": "hkust-nlp/SimpleRL-Zoo-Data",
+  "revision": "50ec8f09045e785fd20c13a508820e77cccb4211",
+  "variant": "qwen",
+  "splits": {
+    "train": {
+      "file": "math_lv3to5_qwen_train.parquet",
+      "raw_rows": 8523,
+      "dropped_empty_gold": 2,
+      "rows": 8521,
+      "sha256_16": "a6ce0b30da9d3be8"
+    },
+    "test": {
+      "file": "math_lv3to5_qwen_test.parquet",
+      "raw_rows": 500,
+      "dropped_empty_gold": 0,
+      "rows": 500,
+      "sha256_16": "127daa21c7ecf85a"
+    }
+  }
+}

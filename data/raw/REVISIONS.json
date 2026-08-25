@@ -1,0 +1,69 @@
+{
+  "math500": {
+    "repo": "HuggingFaceH4/MATH-500",
+    "config": null,
+    "split": "test",
+    "n": 500,
+    "sha256_16": "b4f8c5e53d2b30eb"
+  },
+  "gsm8k": {
+    "repo": "openai/gsm8k",
+    "config": "main",
+    "split": "test",
+    "n": 1319,
+    "sha256_16": "69523fd6c1d81459"
+  },
+  "aime": {
+    "repo": "Maxwell-Jia/AIME_2024",
+    "config": null,
+    "split": "train",
+    "n": 30,
+    "sha256_16": "5e81e801cc4b6ea4"
+  },
+  "imo_answerbench": {
+    "source": "google-deepmind/superhuman/imobench/answerbench_v2.csv",
+    "revision": "96fa6c4cc3a9bb7450ee7b6773b659d3a030dace",
+    "n": 400,
+    "sha256_16": "fe6ae561cc63e1ee"
+  },
+  "omnimath_abel": {
+    "source": "KbsdJames/Omni-MATH",
+    "split": "test",
+    "n": 2924,
+    "prompt": "abel",
+    "bands": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "decontaminated_against": "data/processed/math_lv3to5_abel_train.parquet",
+    "sha256_16": "3fa392b78cad0b3e",
+    "kept": 2924,
+    "dropped_answer": 786,
+    "dropped_contaminated": 3,
+    "dropped_out_of_band": 715
+  },
+  "omnimath_boxed": {
+    "source": "KbsdJames/Omni-MATH",
+    "split": "test",
+    "n": 2924,
+    "prompt": "boxed",
+    "bands": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "decontaminated_against": "data/processed/math_lv3to5_abel_train.parquet",
+    "sha256_16": "328ccddcd3c8ab70",
+    "kept": 2924,
+    "dropped_answer": 786,
+    "dropped_contaminated": 3,
+    "dropped_out_of_band": 715
+  }
+}
